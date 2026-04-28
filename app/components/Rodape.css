@@ -1,0 +1,13 @@
+footer {
+    position: fixed;
+    width: 100%;
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    bottom: 0;
+}
+
+a{
+    color: white;
+}
